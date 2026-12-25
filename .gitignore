@@ -1,0 +1,61 @@
+.env
+*.pyc
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.idea/
+.vscode/
+android/local.properties
+android/app/google-services.json
+**/*service-account*.json
+firebase-adminsdk*.json
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+**/build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+serviceAccount*.json
+firebase-adminsdk*.json
+*.pem
+*.p12
+
+# Local databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.bak
+
+# Build artifacts
+*.apk
+*.aab
+
+# IDE
+.idea/
+.vscode/
+
+# Ignore local Flutter app data
+/mobile/.local-appdata/

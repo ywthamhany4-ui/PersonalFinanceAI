@@ -1,0 +1,25 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "personalfinanceai-e4030",
+          "appId": "1:478188022255:android:80ec707be0f644ea04ae1a",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "personalfinanceai-e4030",
+          "configurations": {
+            "android": "1:478188022255:android:80ec707be0f644ea04ae1a",
+            "web": "1:478188022255:web:f6cb05a32cefbd0904ae1a"
+          }
+        }
+      }
+    }
+  },
+  "storage": {
+    "rules": "storage.rules"
+  }
+}

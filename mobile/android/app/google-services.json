@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "478188022255",
+    "project_id": "personalfinanceai-e4030",
+    "storage_bucket": "personalfinanceai-e4030.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:478188022255:android:80ec707be0f644ea04ae1a",
+        "android_client_info": {
+          "package_name": "com.example.personal_finance_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1LwoW6bXhreuA3gqK0VbhVv10lrcPT_o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
